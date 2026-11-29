@@ -51,23 +51,16 @@ sort: by_weight
 阿西莫格鲁	a xi mo ge lu	0
 上量	shang liang	0
 偏强	pian qiang	0
-王义为	wang yi wei	0
 钝化工艺	dun hua gong yi	0
 # 2026-09-05 新增：热榜新词/角色名/专名（来自 zhihu_missing_2026-09-05 分词缺失词）
-季洁	ji jie	0
 敖白	ao bai	0
-常威	chang wei	0
 矿潮	kuang chao	0
 仲树	zhong shu	0
 九斤	jiu jin	0
 接尿	jie niao	0
-罗维	luo wei	0
-刘洵	liu xun	0
 宗生	zong sheng	0
-王茜	wang qian	0
 矿卡	kuang ka	0
 鸡仔	ji zai	0
-卢虹贝	lu hong bei	0
 步亭	bu ting	0
 猴侠	hou xia	0
 # 2026-09-06 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-06 分词缺失词）
@@ -112,21 +105,16 @@ sort: by_weight
 卡塞姆	ka sai mu	0
 中伦	zhong lun	0
 优青	you qing	0
-宋尔卫	song er wei	0
 李帅	li shuai	0
 短临	duan lin	0
 硬切	ying qie	0
-穆丽尔	mu li er	0
 致同	zhi tong	0
 阿塔图尔克	a ta tu er ke	0
 龙甲	long jia	0
 # 2026-09-10 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-10 分词缺失词）
-赵松源	zhao song yuan	0
 刚峰	gang feng	0
-李若朴	li ruo pu	0
 民机	min ji	0
 沪爷	hu ye	0
-何铸	he zhu	0
 军航	jun hang	0
 商飞	shang fei	0
 喂球	wei qiu	0
@@ -143,8 +131,6 @@ sort: by_weight
 圪蹴	ge jiu	0
 # 2026-09-11 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-11 分词缺失词）
 瑞浦兰钧	rui pu lan jun	0
-徐景昌	xu jing chang	0
-苏护	su hu	0
 姜后	jiang hou	0
 根因	gen yin	0
 带元	dai yuan	0
@@ -155,25 +141,19 @@ sort: by_weight
 贝森特	bei sen te	0
 沃什	wo shi	0
 金忠	jin zhong	0
-梅伯	mei bo	0
 武阳	wu yang	0
-殷郊	yin jiao	0
 走公账	zou gong zhang	0
 # 2026-09-12 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-12 分词缺失词）
-董路	dong lu	0
-林明杰	lin ming jie	0
 穆瓦法格	mu wa fa ge	0
 脸模	lian mo	0
 振金	zhen jin	0
 # 2026-09-13 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-13 分词缺失词）
 哈马	ha ma	0
 刷量	shua liang	0
-庞颖	pang ying	0
 感统	gan tong	0
 长剧	chang ju	0
 书测	shu ce	0
 函评	han ping	0
-刘恋	liu lian	0
 剧方	ju fang	0
 双床	shuang chuang	0
 择主而仕	ze zhu er shi	0
@@ -181,12 +161,10 @@ sort: by_weight
 摇绳	yao sheng	0
 现偶	xian ou	0
 监视哨	jian shi shao	0
-薛静	xue jing	0
 设谋	she mou	0
 # 2026-09-14 新增：热榜新词/专名/技术术语（来自 zhihu_missing_2026-09-14 分词缺失词）
 见性峰	jian xing feng	0
 仪琳	yi lin	0
-方证	fang zheng	0
 定静师太	ding jing shi tai	0
 百厨	bai chu	0
 鬼蟹	gui xie	0
@@ -205,8 +183,6 @@ sort: by_weight
 变湿	bian shi	0
 # 2026-09-15 新增：热榜新词/人名/历史官职/食品与化工术语（来自 zhihu_missing_2026-09-15 分词缺失词）
 水饴	shui yi	0
-毛修之	mao xiu zhi	0
-韩庆川	han qing chuan	0
 东传	dong chuan	0
 护色	hu se	0
 井宝	jing bao	0
@@ -226,7 +202,6 @@ sort: by_weight
 胡葱	hu cong	0
 氧望	yang wang	0
 肌胃	ji wei	0
-华杉	hua shan	0
 葱根	cong gen	0
 沙伊	sha yi	0
 福玻斯	fu bo si	0
@@ -244,10 +219,8 @@ sort: by_weight
 野葱	ye cong	0
 韭葱	jiu cong	0
 # 2026-09-17 新增：知乎热榜热词（人名/金融/地质与技术术语，来自 zhihu_missing_2026-09-17 分词缺失词）
-苏群	su qun	0
 南博	nan bo	0
 备餐量	bei can liang	0
-杨瀚森	yang han sen	0
 达洛	da luo	0
 两工	liang gong	0
 四税	si shui	0
@@ -256,16 +229,13 @@ sort: by_weight
 坡脚	po jiao	0
 富碳	fu tan	0
 弱波	ruo bo	0
-徐湖平	xu hu ping	0
 晚修	wan xiu	0
-朱跃军	zhu yue jun	0
 机酒	ji jiu	0
 机鼻	ji bi	0
 灾前	zai qian	0
 留港	liu gang	0
 登味	deng wei	0
 短端	duan duan	0
-谢什科	xie shi ke	0
 长端	chang duan	0
 卡表	ka biao	0
 # 2026-09-18 新增：知乎热榜热词（人名/新闻简称，来自 zhihu_missing_2026-09-18 分词缺失词）
@@ -273,11 +243,8 @@ sort: by_weight
 若琳	ruo lin	0
 菲方	fei fang	0
 # 2026-09-19 新增：知乎热榜热词（人名/术语，来自 zhihu_missing_2026-09-19 分词缺失词）
-张子勇	zhang zi yong	0
 缩至	suo zhi	0
 # 2026-09-20 新增：知乎热榜热词（人名，来自 zhihu_missing_2026-09-20 分词缺失词）
-冯禧	feng xi	0
-谢欣	xie xin	0
 # 2026-09-21 新增：知乎热榜热词（人物名/术语/新闻与网络简称，来自 zhihu_missing_2026-09-21 分词缺失词）
 留役	liu yi	0
 自宣	zi xuan	0
@@ -308,7 +275,6 @@ sort: by_weight
 崇佛	chong fo	0
 开季	kai ji	0
 根腐	gen fu	0
-王仲方	wang zhong fang	0
 直联	zhi lian	0
 竞合	jing he	0
 经视	jing shi	0
@@ -350,7 +316,6 @@ sort: by_weight
 本传	ben chuan	0
 本调	ben diao	0
 比冲	bi chong	0
-毕赣	bi gan	0
 表活	biao huo	0
 表径	biao jing	0
 表友	biao you	0
@@ -381,12 +346,6 @@ sort: by_weight
 潮骚	chao sao	0
 超纤	chao xian	0
 车评	che ping	0
-谌龙	chen long	0
-陈梦	chen meng	0
-陈念	chen nian	0
-陈识	chen shi	0
-陈汤	chen tang	0
-陈余	chen yu	0
 成帝	cheng di	0
 成膜	cheng mo	0
 冲超	chong chao	0
@@ -410,15 +369,12 @@ sort: by_weight
 德皇	de huang	0
 德日	de ri	0
 登哥	deng ge	0
-邓伦	deng lun	0
 帝舵	di duo	0
 低杆	di gan	0
 电分	dian fen	0
 店匠	dian jiang	0
 电通	dian tong	0
 电院	dian yuan	0
-丁蟹	ding xie	0
-丁修	ding xiu	0
 冬堡	dong bao	0
 动保	dong bao	0
 动捕	dong bu	0
@@ -426,20 +382,17 @@ sort: by_weight
 东决	dong jue	0
 肚财	du cai	0
 都乐	du le	0
-杜尚	du shang	0
 毒唯	du wei	0
 端侧	duan ce	0
 短融	duan rong	0
 二刺	er ci	0
 二发	er fa	0
 二清	er qing	0
-樊登	fan deng	0
 帆高	fan gao	0
 梵几	fan ji	0
 反键	fan jian	0
 帆软	fan ruan	0
 翻硕	fan shuo	0
-范遥	fan yao	0
 放克	fang ke	0
 费纳	fei na	0
 费脑	fei nao	0
@@ -458,7 +411,6 @@ sort: by_weight
 港科	gang ke	0
 高代	gao dai	0
 高弹	gao dan	0
-高迪	gao di	0
 高瓴	gao ling	0
 高魔	gao mo	0
 公大	gong da	0
@@ -489,7 +441,6 @@ sort: by_weight
 国证	guo zheng	0
 海本	hai ben	0
 韩餐	han can	0
-韩琛	han chen	0
 喝法	he fa	0
 黑腐	hei fu	0
 宏包	hong bao	0
@@ -497,20 +448,17 @@ sort: by_weight
 后朋	hou peng	0
 后验	hou yan	0
 护戒	hu jie	0
-胡万	hu wan	0
 华帝	hua di	0
 华米	hua mi	0
 华研	hua yan	0
 患方	huan fang	0
 环量	huan liang	0
-黄昆	huang kun	0
 荒木	huang mu	0
 回坑	hui keng	0
 惠人	hui ren	0
 魂印	hun yin	0
 继保	ji bao	0
 机盖	ji gai	0
-吉鲁	ji lu	0
 基纽	ji niu	0
 基矢	ji shi	0
 机试	ji shi	0
@@ -522,7 +470,6 @@ sort: by_weight
 健哥	jian ge	0
 肩键	jian jian	0
 肩袖	jian xiu	0
-蒋凡	jiang fan	0
 狡啮	jiao nie	0
 校色	jiao se	0
 交收	jiao shou	0
@@ -551,14 +498,12 @@ sort: by_weight
 抗敏	kang min	0
 考虫	kao chong	0
 考频	kao pin	0
-柯本	ke ben	0
 刻滑	ke hua	0
 刻奇	ke qi	0
 课设	ke she	0
 坑产	keng chan	0
 空净	kong jing	0
 空性	kong xing	0
-寇森	kou sen	0
 宽客	kuan ke	0
 昆丁	kun ding	0
 廓形	kuo xing	0
@@ -568,13 +513,9 @@ sort: by_weight
 烂路	lan lu	0
 烂俗	lan su	0
 郎导	lang dao	0
-乐佩	le pei	0
 雷点	lei dian	0
 雷总	lei zong	0
-黎笋	li sun	0
 力线	li xian	0
-李现	li xian	0
-李想	li xiang	0
 离域	li yu	0
 连段	lian duan	0
 凉宫	liang gong	0
@@ -583,13 +524,10 @@ sort: by_weight
 留考	liu kao	0
 流媒	liu mei	0
 路感	lu gan	0
-卢尼	lu ni	0
-陆议	lu yi	0
 罗总	luo zong	0
 绿魔	lv mo	0
 率土	lv tu	0
 略磨	lve mo	0
-马兆	ma zhao	0
 迈瑞	mai rui	0
 迈雅	mai ya	0
 麦汁	mai zhi	0
@@ -636,8 +574,6 @@ sort: by_weight
 诺华	nuo hua	0
 帕南	pa nan	0
 旁友	pang you	0
-裴炎	pei yan	0
-彭磊	peng lei	0
 朋也	peng ye	0
 皮料	pi liao	0
 僻义	pi yi	0
@@ -726,7 +662,6 @@ sort: by_weight
 税筹	shui chou	0
 水膜	shui mo	0
 颂莲	song lian	0
-苏东	su dong	0
 苏牙	su ya	0
 肃宗	su zong	0
 碎星	sui xing	0
@@ -762,9 +697,7 @@ sort: by_weight
 陀氏	tuo shi	0
 拖影	tuo ying	0
 外所	wai suo	0
-王弗	wang fu	0
 网教	wang jiao	0
-王进	wang jin	0
 网龙	wang long	0
 网配	wang pei	0
 网杀	wang sha	0
@@ -803,8 +736,6 @@ sort: by_weight
 晓说	xiao shuo	0
 小斯	xiao si	0
 小物	xiao wu	0
-谢怜	xie lian	0
-谢林	xie lin	0
 信创	xin chuang	0
 信野	xin ye	0
 新游	xin you	0
@@ -816,7 +747,6 @@ sort: by_weight
 学段	xue duan	0
 雪服	xue fu	0
 雪具	xue ju	0
-薛绍	xue shao	0
 雪友	xue you	0
 压暗	ya an	0
 牙叔	ya shu	0
@@ -827,7 +757,6 @@ sort: by_weight
 岩田	yan tian	0
 眼头	yan tou	0
 仰拍	yang pai	0
-杨雄	yang xiong	0
 叶插	ye cha	0
 野吹	ye chui	0
 叶底	ye di	0
@@ -836,12 +765,10 @@ sort: by_weight
 一财	yi cai	0
 衣长	yi chang	0
 易车	yi che	0
-伊戈	yi ge	0
 医工	yi gong	0
 亿航	yi hang	0
 亿健	yi jian	0
 异尖	yi jian	0
-伊角	yi jiao	0
 依萍	yi ping	0
 遗式	yi shi	0
 宜信	yi xin	0
@@ -865,7 +792,6 @@ sort: by_weight
 御田	yu tian	0
 鱼柱	yu zhu	0
 院队	yuan dui	0
-袁华	yuan hua	0
 原贴	yuan tie	0
 月线	yue xian	0
 运化	yun hua	0
@@ -886,11 +812,9 @@ sort: by_weight
 折跃	zhe yue	0
 哲宗	zhe zong	0
 真力	zhen li	0
-甄洛	zhen luo	0
 争顶	zheng ding	0
 正峰	zheng feng	0
 正焕	zheng huan	0
-郑娟	zheng juan	0
 治法	zhi fa	0
 置景	zhi jing	0
 智控	zhi kong	0
@@ -898,7 +822,6 @@ sort: by_weight
 纸书	zhi shu	0
 智爷	zhi ye	0
 中特	zhong te	0
-周洋	zhou yang	0
 注电	zhu dian	0
 主美	zhu mei	0
 主舞	zhu wu	0
@@ -925,7 +848,6 @@ sort: by_weight
 爱隆	ai long	0
 癌栓	ai shuan	0
 安胖	an pang	0
-安溥	an pu	0
 安史	an shi	0
 昂撒	ang sa	0
 奥迷	ao mi	0
@@ -1006,10 +928,8 @@ sort: by_weight
 炒料	chao liao	0
 车托	che tuo	0
 辰东	chen dong	0
-陈欧	chen ou	0
 陈香	chen xiang	0
 趁夜	chen ye	0
-程维	cheng wei	0
 城限	cheng xian	0
 成株	cheng zhu	0
 尺缩	chi suo	0
@@ -1020,7 +940,6 @@ sort: by_weight
 出歌	chu ge	0
 出脚	chu jiao	0
 出膛	chu tang	0
-褚赢	chu ying	0
 川皇	chuan huang	0
 传接	chuan jie	0
 川农	chuan nong	0
@@ -1043,7 +962,6 @@ sort: by_weight
 催单	cui dan	0
 催付	cui fu	0
 崔克	cui ke	0
-崔泽	cui ze	0
 寸屏	cun ping	0
 村小	cun xiao	0
 打感	da gan	0
@@ -1103,7 +1021,6 @@ sort: by_weight
 顶置	ding zhi	0
 丢勒	diu lei	0
 动科	dong ke	0
-董平	dong ping	0
 东师	dong shi	0
 斗柜	dou gui	0
 斗琴	dou qin	0
@@ -1152,7 +1069,6 @@ sort: by_weight
 放缩	fang suo	0
 飞单	fei dan	0
 非晶	fei jing	0
-费马	fei ma	0
 菲迷	fei mi	0
 分锅	fen guo	0
 分裤	fen ku	0
@@ -1171,7 +1087,6 @@ sort: by_weight
 福耀	fu yao	0
 复映	fu ying	0
 改车	gai che	0
-盖蒂	gai di	0
 概统	gai tong	0
 改宗	gai zong	0
 干拌	gan ban	0
@@ -1194,8 +1109,6 @@ sort: by_weight
 高坠	gao zhui	0
 个险	ge xian	0
 跟防	gen fang	0
-耿浩	geng hao	0
-耿弇	geng yan	0
 耕战	geng zhan	0
 弓臂	gong bi	0
 共病	gong bing	0
@@ -1312,8 +1225,6 @@ sort: by_weight
 建信	jian xin	0
 键型	jian xing	0
 桨频	jiang pin	0
-蒋勋	jiang xun	0
-蒋英	jiang ying	0
 讲者	jiang zhe	0
 脚贴	jiao tie	0
 脚托	jiao tuo	0
@@ -1365,7 +1276,6 @@ sort: by_weight
 可育	ke yu	0
 客战	ke zhan	0
 空窗	kong chuang	0
-孔卡	kong ka	0
 空天	kong tian	0
 空炸	kong zha	0
 跨店	kua dian	0
@@ -1541,7 +1451,6 @@ sort: by_weight
 朴朴	pu pu	0
 普心	pu xin	0
 气感	qi gan	0
-齐衡	qi heng	0
 棋界	qi jie	0
 弃猫	qi mao	0
 七普	qi pu	0
@@ -1570,7 +1479,6 @@ sort: by_weight
 墙固	qiang gu	0
 抢课	qiang ke	0
 枪迷	qiang mi	0
-乔托	qiao tuo	0
 秦吏	qin li	0
 琴箱	qin xiang	0
 琴型	qin xing	0
@@ -1692,7 +1600,6 @@ sort: by_weight
 宿华	su hua	0
 速览	su lan	0
 速热	su re	0
-苏颂	su song	0
 速弹	su tan	0
 素体	su ti	0
 苏修	su xiu	0
@@ -1719,7 +1626,6 @@ sort: by_weight
 题源	ti yuan	0
 甜白	tian bai	0
 天能	tian neng	0
-田荣	tian rong	0
 天舟	tian zhou	0
 条框	tiao kuang	0
 跳音	tiao yin	0
@@ -1832,7 +1738,6 @@ sort: by_weight
 秀策	xiu ce	0
 续班	xu ban	0
 续报	xu bao	0
-宣姜	xuan jiang	0
 雪宝	xue bao	0
 血钾	xue jia	0
 询单	xun dan	0
@@ -1865,7 +1770,6 @@ sort: by_weight
 椅脚	yi jiao	0
 意军	yi jun	0
 医考	yi kao	0
-伊姆	yi mu	0
 遗鸥	yi ou	0
 易武	yi wu	0
 医械	yi xie	0
@@ -1925,12 +1829,9 @@ sort: by_weight
 占点	zhan dian	0
 詹黑	zhan hei	0
 站会	zhan hui	0
-詹俊	zhan jun	0
 詹眉	zhan mei	0
 战象	zhan xiang	0
-赵盾	zhao dun	0
 找虐	zhao nve	0
-赵雍	zhao yong	0
 浙传	zhe chuan	0
 褶线	zhe xian	0
 真粉	zhen fen	0
@@ -1963,7 +1864,6 @@ sort: by_weight
 中哲	zhong zhe	0
 周测	zhou ce	0
 舟游	zhou you	0
-周源	zhou yuan	0
 驻村	zhu cun	0
 主防	zhu fang	0
 铸钱	zhu qian	0
@@ -1979,7 +1879,6 @@ sort: by_weight
 转势	zhuan shi	0
 撞款	zhuang kuan	0
 浊化	zhuo hua	0
-卓伟	zhuo wei	0
 自刀	zi dao	0
 自渡	zi du	0
 自机	zi ji	0
@@ -2009,7 +1908,6 @@ sort: by_weight
 全层	quan ceng	0
 多半儿	duo ban er	0
 洛奥	luo ao	0
-潘展乐	pan zhan le	0
 苏福省	su fu sheng	0
 钳产	qian chan	0
 黑嘴	hei zui	0
@@ -2017,14 +1915,9 @@ sort: by_weight
 # 2026-09-22 补：漏屎（用户指定）
 漏屎	lou shi	0
 # 2026-09-23 新增：知乎热榜热词（人物名/封神演义与丹道术语/历史地名/品牌与技术简称，来自 zhihu_missing_2026-09-23 分词缺失词）
-王占金	wang zhan jin	0
-李涯	li ya	0
 鹿姐	lu jie	0
 翠平	cui ping	0
-李艮	li gen	0
 殷氏	yin shi	0
-余化	yu hua	0
-高继能	gao ji neng	0
 丹道	dan dao	0
 心猿	xin yuan	0
 截教	jie jiao	0
@@ -2049,9 +1942,7 @@ sort: by_weight
 # 2026-09-26 新增：知乎热榜热词（人物名/体育术语/教育术语/封神演义与西游记术语/饮食与网络用语，来自 zhihu_missing_2026-09-26 分词缺失词）
 台儿沟	tai er gou	0
 汶颂	wen song	0
-卢特尼克	lu te ni ke	0
 凤娇	feng jiao	0
-李李	li li	0
 综高派	zong gao pai	0
 综高	zong gao	0
 普职	pu zhi	0
@@ -2060,9 +1951,7 @@ sort: by_weight
 二单	er dan	0
 团赛	tuan sai	0
 恶用	e yong	0
-李琦	li qi	0
 普里查扬	pu li cha yang	0
-王朱悦	wang zhu yue	0
 短保	duan bao	0
 纯咸	chun xian	0
 东厅	dong ting	0
@@ -2072,18 +1961,14 @@ sort: by_weight
 冤愆	yuan qian	0
 分功	fen gong	0
 华策	hua ce	0
-卢美琳	lu mei lin	0
 咸党	xian dang	0
 咸点	xian dian	0
 多枪制	duo qiang zhi	0
 夺牌	duo pai	0
 台内	tai nei	0
 提浆	ti jiang	0
-曾克理	zeng ke li	0
 爱菊	ai ju	0
 玄功	xuan gong	0
-章亦君	zhang yi jun	0
-肖奈	xiao nai	0
 苔条	tai tiao	0
 茶居	cha ju	0
 解化	jie hua	0
@@ -2098,8 +1983,6 @@ sort: by_weight
 硬坎	ying kan	0
 # 2026-09-27 新增：知乎热榜热词（影视人物与机构名/蹄类演化术语/生物与天文术语/饮食与网络用语，来自 zhihu_missing_2026-09-27 分词缺失词）
 明典	ming dian	0
-边居寒	bian ju han	0
-井有正	jing you zheng	0
 蹄靴	ti xue	0
 人蹄	ren ti	0
 有蹄	you ti	0
@@ -2139,9 +2022,7 @@ sort: by_weight
 项氏	xiang shi	0
 装反	zhuang fan	0
 # 2026-09-28 新增：知乎热榜热词（影视人物与机构名/国际时事与网络用语/生物与天文术语/科技与饮食用语，来自 zhihu_missing_2026-09-28 分词缺失词）
-吕宗方	lv zong fang	0
 左蓝	zuo lan	0
-马奎	ma kui	0
 冯剑	feng jian	0
 二保小	er bao xiao	0
 归建	gui jian	0
@@ -2179,7 +2060,6 @@ sort: by_weight
 鲜汁	xian zhi	0
 软乎	ruan hu	0
 张雪	zhang xue	0
-杨角风	yang jiao feng	0
 布东戈	bu dong ge	0
 边保	bian bao	0
 跨代	kua dai	0
@@ -2190,10 +2070,8 @@ sort: by_weight
 挠攘	nao rang	0
 乌角鲨	wu jiao sha	0
 # 2026-09-29 新增：知乎热榜热词（体育人物与教练名/网络昵称/金融监管与车务术语/历史军事与武术术语，来自 zhihu_missing_2026-09-29 分词缺失词）
-任少芬	ren shao fen	0
 队短	dui duan	0
 苟局	gou ju	0
-李矛	li mao	0
 白户	bai hu	0
 背户	bei hu	0
 金监	jin jian	0
@@ -2201,18 +2079,11 @@ sort: by_weight
 批贷	pi dai	0
 泳队	yong dui	0
 身管	shen guan	0
-郑刚	zheng gang	0
 闯禁	chuang jin	0
 鞭锏	bian jian	0
 # 2026-09-30 新增：知乎热榜热词（明末历史人物与科技人物名/古建访古与文史术语/网络航空与金融房产用语，来自 zhihu_missing_2026-09-30 分词缺失词）
-侯峒曾	hou dong zeng	0
-侯岐曾	hou qi zeng	0
-黄渊耀	huang yuan yao	0
-季逸超	ji yi chao	0
-罗福莉	luo fu li	0
 肖弘	xiao hong	0
 栾剑	luan jian	0
-陈妤颉	chen yu jie	0
 窟区	ku qu	0
 券门	quan men	0
 塔基	ta ji	0
@@ -2231,7 +2102,6 @@ sort: by_weight
 去化	qu hua	0
 转盈	zhuan ying	0
 # 2026-10-01 新增：知乎热榜热词（文学人物名与媒体/网络博主名，来自 zhihu_missing_2026-10-01 分词缺失词）
-周吉婕	zhou ji jie	0
 文春	wen chun	0
 # 2026-10-02 新增：知乎热榜热词（交通驾驶与新闻用语/漫画家名/文本用语，来自 zhihu_missing_2026-10-02 分词缺失词）
 别车	bie che	0
@@ -2244,10 +2114,8 @@ sort: by_weight
 全法	quan fa	0
 官帑	guan tang	0
 幻刃	huan ren	0
-陈佳	chen jia	0
 # 2026-10-05 新增：知乎热榜热词（地名/人物名/经济与航运用语，来自 zhihu_missing_2026-10-05 分词缺失词）
 库皮扬斯克	ku pi yang si ke	0
-沈伯洋	shen bo yang	0
 油运	you yun	0
 # 2026-10-07 新增：知乎热榜热词（科技术语/时政经济用语/人物名，来自 zhihu_missing_2026-10-07 分词缺失词）
 三值	san zhi	0
@@ -2259,7 +2127,6 @@ sort: by_weight
 中右	zhong you	0
 转右	zhuan you	0
 退意	tui yi	0
-牟倩文	mou qian wen	0
 此沙	ci sha	0
 卤汤	lu tang	0
 椎牛	zhui niu	0
@@ -2268,9 +2135,6 @@ sort: by_weight
 缅军	mian jun	0
 缅方	mian fang	0
 缅中	mian zhong	0
-魏超仁	wei chao ren	0
-魏清涛	wei qing tao	0
-明学昌	ming xue chang	0
 丹穗	dan sui	0
 莫乔图	mo qiao tu	0
 莫艾河	mo ai he	0
@@ -2287,10 +2151,6 @@ sort: by_weight
 时间槽	shi jian cao	0
 诊查	zhen cha	0
 首责	shou ze	0
-查拉耶娃	cha la ye wa	0
-王棋	wang qi	0
-周铭	zhou ming	0
-王星	wang xing	0
 深柜	shen gui	0
 联排	lian pai	0
 担事	dan shi	0
@@ -2298,15 +2158,11 @@ sort: by_weight
 电显	dian xian	0
 汪达尔人	wang da er ren	0
 # 2026-10-09 新增：知乎热榜热词（唐末与民国军政人物/国际人物与民族/汉服与时尚术语/体育与网络用语/生活与生物医药用语，来自 zhihu_missing_2026-10-09 分词缺失词）
-姚令言	yao ling yan	0
-段文楚	duan wen chu	0
 荔非元礼	li fei yuan li	0
-毕自肃	bi zi su	0
 刘峙	liu zhi	0
 黄维	huang wei	0
 凯申	kai shen	0
 蒋宋孔陈	jiang song kong chen	0
-骆明楷	luo ming kai	0
 田湖	tian hu	0
 赫雷罗	he lei luo	0
 纳马人	na ma ren	0
@@ -2351,13 +2207,7 @@ sort: by_weight
 欧律斯透斯	ou lv si tou si	0
 摩涅莫绪涅	mo nie mo xu nie	0
 阿尔克墨涅	a er ke mo nie	0
-欧律诺墨	ou lv nuo mo	0
 得洛斯	de luo si	0
-杜进忠	du jin zhong	0
-宋进喜	song jin xi	0
-刘进喜	liu jin xi	0
-王库儿	wang ku er	0
-魏进忠	wei jin zhong	0
 京营	jing ying	0
 宫婢	gong bi	0
 闯宫	chuang gong	0
@@ -2377,25 +2227,19 @@ sort: by_weight
 篡取	cuan qu	0
 # 2026-10-12 新增：知乎热榜热词（明代宫廷史人物与术语/两宋文史与谥号/国漫影视与体育网络用语/化工与医学术语，来自 zhihu_missing_2026-10-12 分词缺失词）
 壮缪侯	zhuang miu hou	0
-林昭	lin zhao	0
 芬顿	fen dun	0
 辛几何	xin ji he	0
 郭爱	guo ai	0
-郭登	guo deng	0
-刘娥	liu e	0
 妻眷	qi juan	0
 无冠	wu guan	0
-李婧	li jing	0
 熹宗	xi zong	0
 邵妃	shao fei	0
 陈素	chen su	0
 内壮功	nei zhuang gong	0
 千问	qian wen	0
-夏言	xia yan	0
 失独	shi du	0
 女教	nv jiao	0
 宋末	song mo	0
-张孚敬	zhang fu jing	0
 慈安	ci an	0
 憨货	han huo	0
 扩店	kuo dian	0
@@ -2407,12 +2251,10 @@ sort: by_weight
 脂醇	zhi chun	0
 西李	xi li	0
 谭斌	tan bin	0
-赵星棠	zhao xing tang	0
 邓皇后	deng huang hou	0
 释意	shi yi	0
 马圣	ma sheng	0
 骨量	gu liang	0
-黄媛介	huang yuan jie	0
 # 2026-10-13 新增：知乎热榜热词（游戏与游戏社区用语/网文用语/生物防治与建筑环境术语/睡眠类型术语/汽车科技品牌与人物名，来自 zhihu_missing_2026-10-13 分词缺失词）
 卵卡	luan ka	0
 魂游	hun you	0
@@ -2431,7 +2273,6 @@ sort: by_weight
 早型	zao xing	0
 晨型	chen xing	0
 曼娘	man niang	0
-石昱莉	shi yu li	0
 战点	zhan dian	0
 老菊	lao ju	0
 铁梅	tie mei	0
@@ -2444,7 +2285,6 @@ sort: by_weight
 书桓	shu huan	0
 尔泰	er tai	0
 蒙丹	meng dan	0
-马伊俐	ma yi li	0
 吴祯	wu zhen	0
 施晗	shi han	0
 武网	wu wang	0
@@ -2454,7 +2294,6 @@ sort: by_weight
 牢田	lao tian	0
 祁驴	qi lv	0
 软辅	ruan fu	0
-田柯宇	tian ke yu	0
 五源	wu yuan	0
 判测胜券本征	pan ce sheng quan ben zheng	0
 姆伯莫	mu bo mo	0
@@ -2480,7 +2319,6 @@ sort: by_weight
 炕屏	kang ping	0
 罪臣	zui chen	0
 赞诗	zan shi	0
-吴亚存	wu ya cun	0
 吴简	wu jian	0
 周忠	zhou zhong	0
 周晖	zhou hui	0
@@ -2520,7 +2358,6 @@ sort: by_weight
 洛博	luo bo	0
 夜盘	ye pan	0
 日盘	ri pan	0
-崔添翼	cui tian yi	0
 汪顺	wang shun	0
 马人	ma ren	0
 漆床	qi chuang	0
@@ -2532,27 +2369,21 @@ sort: by_weight
 官设	guan she	0
 带外	dai wai	0
 舵面	duo mian	0
-梁文锋	liang wen feng	0
 殖人	zhi ren	0
 限消	xian xiao	0
 # 2026-10-18 新增：知乎热榜热词（网络用语与政治绰号/影视体育与围棋人物名/文史地理与风物术语/时间计量与生物学术语/汽车品牌与方言日常用语，来自 zhihu_missing_2026-10-18 分词缺失词）
 牢尹	lao yin	0
 盛帆	sheng fan	0
 丁奕	ding yi	0
-丁奕可	ding yi ke	0
 两蒋	liang jiang	0
 临江楼	lin jiang lou	0
 水证	shui zheng	0
-丁善玺	ding shan xi	0
 刘劲	liu jin	0
-史楚金	shi chu jin	0
 叶帅	ye shuai	0
 大冰	da bing	0
 姐俩	jie lia	0
-姚继荣	yao ji rong	0
 小申	xiao shen	0
 尾须	wei xu	0
-李定保	li ding bao	0
 极越	ji yue	0
 福里曼	fu li man	0
 粗看	cu kan	0
@@ -2580,10 +2411,8 @@ sort: by_weight
 卡段	ka duan	0
 厂队	chang dui	0
 双赛	shuang sai	0
-叶志铭	ye zhi ming	0
 国马	guo ma	0
 岳爷爷	yue ye ye	0
-徐冰洁	xu bing jie	0
 惨样	can yang	0
 抗振	kang zhen	0
 星间	xing jian	0
@@ -2606,7 +2435,6 @@ sort: by_weight
 零薪	ling xin	0
 飞图	fei tu	0
 餐碟	can die	0
-马杜埃凯	ma du ai kai	0
 # 2026-10-20 新增：知乎热榜热词（博主与网络主播/三国与文史人物术语/半导体存储与股市用语/装修与医学及生活术语/艺术与俄餐饮食用语，来自 zhihu_missing_2026-10-20 分词缺失词）
 王扁	wang bian	0
 齐枫	qi feng	0
@@ -2676,13 +2504,11 @@ sort: by_weight
 吴芝	wu zhi	0
 霍某	huo mou	0
 莫某	mo mou	0
-巴尔代拉	ba er dai la	0
 复氧	fu yang	0
 安子	an zi	0
 矫臭	jiao chou	0
 马真塔	ma zhen ta	0
 玛德莲	ma de lian	0
-黄伯央	huang bo yang	0
 左刚	zuo gang	0
 梁圣	liang sheng	0
 老詹	lao zhan	0
@@ -2737,11 +2563,6 @@ sort: by_weight
 尤烈尔	you lie er	0
 曼因	man yin	0
 奥米	ao mi	0
-高叶	gao ye	0
-赵涛	zhao tao	0
-邱祺缘	qiu qi yuan	0
-卜庆启	bu qing qi	0
-潘家铮	pan jia zheng	0
 斯泰内	si tai nei	0
 西摩	xi mo	0
 石龙坝	shi long ba	0
@@ -2791,7 +2612,6 @@ sort: by_weight
 寓军	yu jun	0
 补赛	bu sai	0
 西太	xi tai	0
-邓浩洪	deng hao hong	0
 长痛	chang tong	0
 丝麻	si ma	0
 主尊	zhu zun	0
@@ -2844,12 +2664,10 @@ sort: by_weight
 馆方	guan fang	0
 红迪	hong di	0
 拉张	la zhang	0
-兰克尔泽	lan ke er ze	0
 户子	hu zi	0
 # 2026-10-24 新增：知乎热榜热词（时政军事与科技术语/人物名与网络用语/体育竞技/饮食烹饪/生活与经济术语，来自 zhihu_missing_2026-10-24 分词缺失词）
 插问	cha wen	0
 冯朵	feng duo	0
-包丽	bao li	0
 千球	qian qiu	0
 巴奥	ba ao	0
 援乌	yuan wu	0
@@ -2878,7 +2696,6 @@ sort: by_weight
 赫格塞思	he ge sai si	0
 铁誓	tie shi	0
 锅热	guo re	0
-陆婷	lu ting	0
 一鱼三吃	yi yu san chi	0
 恩塔	en ta	0
 鸽鸽	ge ge	0
@@ -2899,20 +2716,13 @@ sort: by_weight
 碧潼	bi tong	0
 瓮津	weng jin	0
 驻朝	zhu chao	0
-曹晚植	cao wan zhi	0
-师哲	shi zhe	0
-范祥	fan xiang	0
 陶母	tao mu	0
 湛氏	zhan shi	0
-曾纪鸿	zeng ji hong	0
-钱乃荣	qian nai rong	0
 三电	san dian	0
 长协	chang xie	0
 托位	tuo wei	0
 涉诈	she zha	0
 成飞	cheng fei	0
-杨植麟	yang zhi lin	0
-陈宇森	chen yu sen	0
 东润	dong run	0
 东润杯	dong run bei	0
 三球	san qiu	0
@@ -2940,15 +2750,10 @@ sort: by_weight
 菲翔	fei xiang	0
 # 2026-10-26 新增：知乎热榜热词（时政选举/电影票房/游戏与电竞/篮球与足球/嗅觉科学/生活与消费，来自 zhihu_missing_2026-10-26 分词缺失词）
 武铁	wu tie	0
-卢拉	lu la	0
 菜鹅	cai e	0
 芸璐	yun lu	0
 卡烈	ka lie	0
 狼母	lang mu	0
-解缙	xie jin	0
-张彻	zhang che	0
-李孟贤	li meng xian	0
-邓连松	deng lian song	0
 甄家班	zhen jia ban	0
 两波	liang bo	0
 为质	wei zhi	0
@@ -2988,9 +2793,6 @@ sort: by_weight
 刘忍	liu ren	0
 独撑	du cheng	0
 # 2026-10-28 新增：知乎热榜热词（人物名/外交用语/科技热词，来自 zhihu_missing_2026-10-28 分词缺失词）
-吴正结	wu zheng jie	0
-严柳晴	yan liu qing	0
-钟淑如	zhong shu ru	0
 以媒	yi mei	0
 欧方	ou fang	0
 玄戒	xuan jie	0
@@ -3010,9 +2812,6 @@ sort: by_weight
 同乘	tong cheng	0
 评教	ping jiao	0
 # 2026-11-03 新增：知乎热榜热词（人物名「侯卓成」「杨汝晴」「周沁瑶」，品牌名「鸿蒙智行」，常用词「开谈」，来自 zhihu_missing_2026-11-03 分词缺失词）
-侯卓成	hou zhuo cheng	0
-杨汝晴	yang ru qing	0
-周沁瑶	zhou qin yao	0
 鸿蒙智行	hong meng zhi xing	0
 开谈	kai tan	0
 # 2026-11-04 新增：知乎热榜热词（医学术语「心脏压塞」、团队名「永达智诚」、院校简称「鲁艺」、常用词「多省」「疑因」「预载」，来自 zhihu_missing_2026-11-04 分词缺失词）
@@ -3026,7 +2825,6 @@ sort: by_weight
 亚萨明	ya sa ming	0
 # 2026-11-07 补录热词（时政安全「暴恐」、人物名「任冲昊」、通信常用词「来显」）
 暴恐	bao kong	0
-任冲昊	ren chong hao	0
 来显	lai xian	0
 # 2026-11-08 新增：知乎热榜热词（原神与《影之刃零》角色/电竞与体育/军事枪械/超冷原子与生物/影视综艺人物/历史与网络用语，来自 zhihu_missing_2026-11-08 分词缺失词）
 达妮卡	da ni ka	0
@@ -3043,12 +2841,7 @@ sort: by_weight
 闷平	men ping	0
 零冠	ling guan	0
 退排	tui pai	0
-陈熠	chen yi	0
-胡荷韬	hu he tao	0
-马马杜	ma ma du	0
 唐田	tang tian	0
-吴奕博	wu yi bo	0
-刘畅	liu chang	0
 备弹	bei dan	0
 突防	tu fang	0
 节套	jie tao	0
@@ -3063,15 +2856,11 @@ sort: by_weight
 剩谷	sheng gu	0
 灭雀	mie que	0
 藏冰	cang bing	0
-梁其伟	liang qi wei	0
-宋年欢	song nian huan	0
 魏娆	wei rao	0
 剧粉	ju fen	0
 组讯	zu xun	0
 餐损	can sun	0
 七鲜	qi xian	0
-王娡	wang zhi	0
-金俗	jin su	0
 老印	lao yin	0
 老钟	lao zhong	0
 普帝	pu di	0
@@ -3096,11 +2885,9 @@ sort: by_weight
 石太线	shi tai xian	0
 张垣	zhang yuan	0
 崇简王	chong jian wang	0
-朱见泽	zhu jian ze	0
 村碑	cun bei	0
 竹匠	zhu jiang	0
 扇凉	shan liang	0
-牛耿	niu geng	0
 唐贵	tang gui	0
 # 2026-11-10 新增：知乎热榜热词（秦陵考古与丧葬制度/儿童营养/畜牧养殖/网络用语/人物名，来自 zhihu_missing_2026-11-10 分词缺失词）
 头箱	tou xiang	0
@@ -3115,12 +2902,9 @@ sort: by_weight
 爬跨台	pa kua tai	0
 欧裔	ou yi	0
 梅斯蒂索	mei si di suo	0
-费登奎斯	fei deng kui si	0
 降本增笑	jiang ben zeng xiao	0
 阿越	a yue	0
 吴博	wu bo	0
-周军	zhou jun	0
-付鹏	fu peng	0
 # 2026-11-11 新增：知乎热榜热词（企业/人口/粤语/影视人物/网络用语，来自 zhihu_missing_2026-11-11 分词缺失词）
 闻泰	wen tai	0
 达峰	da feng	0
@@ -3128,17 +2912,14 @@ sort: by_weight
 恬妞	tian niu	0
 演法	yan fa	0
 微焦	wei jiao	0
-程东	cheng dong	0
 野核	ye he	0
 青稚	qing zhi	0
 圈米	quan mi	0
 # 2026-11-12 新增：知乎热榜热词（足球人物/手作玩具/食品工业/制造工艺/相声人物/神话角色/游戏角色/企业，来自 zhihu_missing_2026-11-12 分词缺失词）
-吴曦	wu xi	0
 拼豆店	pin dou dian	0
 菌数	jun shu	0
 劣变	lie bian	0
 错装	cuo zhuang	0
-朱阔泉	zhu kuo quan	0
 深沙神	shen sha shen	0
 蛊鹤	gu he	0
 恩喜村	en xi cun	0
@@ -3159,13 +2940,9 @@ sort: by_weight
 重跑	chong pao	0
 # 2026-11-13 补充：网络流行语（百万漕工衣食所系）
 # 2026-11-14 新增：知乎热榜热词（影视人物/企业历史/金融航空/工艺文化/医疗口语，来自 zhihu_missing_2026-11-14 分词缺失词）
-文吉儿	wen ji er	0
 潘樾	pan yue	0
-李凤	li feng	0
 基尔比	ji er bi	0
-蓝鸿春	lan hong chun	0
 维嘉	wei jia	0
-麦林	mai lin	0
 豆姐	dou jie	0
 世大	shi da	0
 世大半导体	shi da ban dao ti	0
@@ -3190,7 +2967,6 @@ sort: by_weight
 # 2026-11-15 新增：知乎热榜热词（英雄联盟/影视人物/遗传统计/法律金融/游戏文化，来自 zhihu_missing_2026-11-15 分词缺失词）
 尺帝	chi di	0
 世一上	shi yi shang	0
-郑长符	zheng chang fu	0
 年际	nian ji	0
 子辈	zi bei	0
 乌方	wu fang	0
@@ -3223,7 +2999,6 @@ sort: by_weight
 硬光	ying guang	0
 落幅	luo fu	0
 起幅	qi fu	0
-付义涵	fu yi han	0
 宫檐	gong yan	0
 尼子	ni zi	0
 暮风	mu feng	0
@@ -3245,12 +3020,10 @@ sort: by_weight
 墨珠	mo zhu	0
 逮人	dai ren	0
 # 2026-11-18 新增：知乎热榜热词（国足/Doggo 抢女友事件/LOL 主播/再见爱人/三国，来自 zhihu_missing_2026-11-18 分词缺失词）
-王钰栋	wang yu dong	0
 庭米	ting mi	0
 冠纬	guan wei	0
 咖哥	ka ge	0
 我勒个	wo lei ge	0
-李行亮	li xing liang	0
 移宠	yi chong	0
 # 2026-11-18 补充热词（董督/治孤/乳首）
 董督	dong du	0
@@ -3300,7 +3073,6 @@ sort: by_weight
 充绒	chong rong	0
 坦博尔	tan bo er	0
 # 水浒与佛学
-鲁提辖	lu ti xia	0
 颂子	song zi	0
 金绳	jin sheng	0
 玉锁	yu suo	0
@@ -3318,7 +3090,6 @@ sort: by_weight
 非常设	fei chang she	0
 平独镇露	ping du zhen lu	0
 # 人物
-祝炜	zhu wei	0
 # 2026-11-19 补充网络热词（破壁机梗）
 日的一声	ri de yi sheng	0
 打成糊糊	da cheng hu hu	0
@@ -3348,9 +3119,7 @@ sort: by_weight
 西传	xi chuan	0
 # 人物
 傅仁昀	fu ren yun	0
-关肇直	guan zhao zhi	0
 王大令	wang da ling	0
-姚顺雨	yao shun yu	0
 韩援	han yuan	0
 # 采暖与热泵
 热惰性	re duo xing	0
@@ -3381,29 +3150,18 @@ sort: by_weight
 护肠	hu chang	0
 掺毒	chan du	0
 # 影视与人物
-成毅	cheng yi	0
-吴定缘	wu ding yuan	0
-苏荆溪	su jing xi	0
 # 地名
 尾道	wei dao	0
 # 2026-11-21 补充：口语与数码用语
 充会电	chong hui dian	0
 # 2026-11-22 新增：知乎热榜热词（影视与人物/饮食品牌/常用与网络用语，来自 zhihu_missing_2026-11-22 分词缺失词）
 # 影视与人物
-卞赫俊	bian he jun	0
 京烁	jing shuo	0
-周晟安	zhou sheng an	0
-宋知节	song zhi jie	0
 徐牧	xu mu	0
 时穗	shi sui	0
 智允	zhi yun	0
-白清枚	bai qing mei	0
-钱小卉	qian xiao hui	0
-陈默	chen mo	0
 棍夫	gun fu	0
 # 人物
-宋欣桥	song xin qiao	0
-邝兆雷	kuang zhao lei	0
 # 饮食与品牌
 冰煮鲜羊	bing zhu xian yang	0
 天边羊多	tian bian yang duo	0
@@ -3415,3 +3173,704 @@ sort: by_weight
 拼式	pin shi	0
 水盐平衡	shui yan ping heng	0
 错选	cuo xuan	0
+
+# 语料新词发现（本地热榜语料）
+# 电竞与赛事
+先锋赛	xian feng sai	0
+# 饮食
+干菜汤	gan cai tang	0
+蟑螂粉	zhang lang fen	0
+# 网络与文娱
+连载权	lian zai quan	0
+刷短剧	shua duan ju	0
+二期生	er qi sheng	0
+亲友卡	qin you ka	0
+# 科技与历史
+参数量	can shu liang	0
+伪史料	wei shi liao	0
+青训班	qing xun ban	0
+双曲拱	shuang qu gong	0
+窗户税	chuang hu shui	0
+
+# 2026-11-23 新增：知乎热榜热词（游泳与运动/科技与人物/地名/常用与网络用语，来自 zhihu_missing_2026-11-23 分词缺失词）
+# 游泳与运动
+池壁	chi bi	0
+仰漂	yang piao	0
+助浮	zhu fu	0
+泳手	yong shou	0
+浮物	fu wu	0
+乒丝	ping si	0
+竞体	jing ti	0
+# 科技与人物
+跳数	tiao shu	0
+防割	fang ge	0
+副绳	fu sheng	0
+验错	yan cuo	0
+博二	bo er	0
+王波	wang bo	0
+凝动	ning dong	0
+# 地名
+青岗岭	qing gang ling	0
+洒渔镇	sa yu zhen	0
+鸡翼角	ji yi jiao	0
+# 常用与网络用语
+真料	zhen liao	0
+# 语料新词发现（MNBVC 知乎语料）
+# 医学与生物
+升白针	sheng bai zhen	0
+致热原	zhi re yuan	0
+猫藓	mao xian	0
+# 科技与数码
+残幅机	can fu ji	0
+飞控板	fei kong ban	0
+低色域	di se yu	0
+冷萃液	leng cui ye	0
+售药机	shou yao ji	0
+数智人	shu zhi ren	0
+表活剂	biao huo ji	0
+星下点	xing xia dian	0
+独显版	du xian ban	0
+简中版	jian zhong ban	0
+劣化版	lie hua ban	0
+混联式	hun lian shi	0
+# 学术与教育
+音系学	yin xi xue	0
+正态性	zheng tai xing	0
+乘子法	cheng zi fa	0
+信效度	xin xiao du	0
+性数格	xing shu ge	0
+超纲词	chao gang ci	0
+分镜师	fen jing shi	0
+产培生	chan pei sheng	0
+行研岗	hang yan gang	0
+校招季	xiao zhao ji	0
+毕设展	bi she zhan	0
+预推免	yu tui mian	0
+教培班	jiao pei ban	0
+大子刊	da zi kan	0
+老干体	lao gan ti	0
+美漫界	mei man jie	0
+粉圈化	fen quan hua	0
+抽离感	chou li gan	0
+# 金融
+开普票	kai pu piao	0
+建空单	jian kong dan	0
+开多单	kai duo dan	0
+# 游戏与动漫
+八人局	ba ren ju	0
+通级赛	tong ji sai	0
+狗球流	gou qiu liu	0
+主忠内	zhu zhong nei	0
+补天士	bu tian shi	0
+野太刀	ye tai dao	0
+七肢桶	qi zhi tong	0
+圣盔谷	sheng kui gu	0
+马莱国	ma lai guo	0
+# 历史与考古
+喀喇汗	ka la han	0
+乌古斯	wu gu si	0
+庙底沟	miao di gou	0
+# 品牌与机构
+蚂蜂窝	ma feng wo	0
+老白汾	lao bai fen	0
+美皮护	mei pi hu	0
+深高金	shen gao jin	0
+新格伦	xin ge lun	0
+# 生活与网络
+多肉土	duo rou tu	0
+泡脚药	pao jiao yao	0
+诱蚊剂	you wen ji	0
+伪摇	wei yao	0
+胖友	pang you	0
+麻溜地	ma liu de	0
+刊文	kan wen	0
+
+# 2026-11-24 新增：知乎热榜热词（时政与人物/科技与交通/金融/体育/影视/地名/社会与教育/常用与网络用语，来自 zhihu_missing_2026-11-24 分词缺失词）
+# 时政与人物
+麻某	ma mou	0
+# 科技与交通
+供风	gong feng	0
+# 金融
+收高	shou gao	0
+# 体育
+罗威	luo wei	0
+万项	wan xiang	0
+克林根	ke lin gen	0
+通卡拉	tong ka la	0
+保三争二	bao san zheng er	0
+# 影视
+# 地名
+古墟	gu xu	0
+藏寨	zang zhai	0
+# 社会与教育
+托班	tuo ban	0
+# 常用与网络用语
+候着	hou zhe	0
+吉列豆蒸	ji lie dou zheng	0
+# 医学与生物
+散瞳药	san tong yao	0
+肠脑轴	chang nao zhou	0
+硫磺皂	liu huang zao	0
+盾皮鱼	dun pi yu	0
+真骨鱼	zhen gu yu	0
+蚊母树	wen mu shu	0
+鸡枞菌	ji zong jun	0
+升白片	sheng bai pian	0
+止血棉	zhi xue mian	0
+小耳症	xiao er zheng	0
+髋膝踝	kuan xi huai	0
+邻面龋	lin mian qu	0
+耵聍栓	ding ning shuan	0
+蔗蟾蜍	zhe chan chu	0
+厌氧性	yan yang xing	0
+
+# 科技与数码
+空键程	kong jian cheng	0
+隔电墙	ge dian qiang	0
+翼尖涡	yi jian wo	0
+馈源舱	kui yuan cang	0
+抗混叠	kang hun die	0
+恒压源	heng ya yuan	0
+波阵面	bo zhen mian	0
+键线式	jian xian shi	0
+指星笔	zhi xing bi	0
+诱蚊灯	you wen deng	0
+助眠仪	zhu mian yi	0
+抗炫光	kang xuan guang	0
+集显版	ji xian ban	0
+文青版	wen qing ban	0
+光线枪	guang xian qiang	0
+地平仪	di ping yi	0
+声全息	sheng quan xi	0
+列存表	lie cun biao	0
+氟化氙	fu hua xian	0
+直积态	zhi ji tai	0
+轻子数	qing zi shu	0
+高红移	gao hong yi	0
+电弱力	dian ruo li	0
+准稳态	zhun wen tai	0
+非定常	fei ding chang	0
+测年法	ce nian fa	0
+黄经差	huang jing cha	0
+肌源性	ji yuan xing	0
+核意面	he yi mian	0
+土卫七	tu wei qi	0
+坡印廷	po yin ting	0
+
+# 学术与教育
+卡方值	ka fang zhi	0
+特值法	te zhi fa	0
+唯分论	wei fen lun	0
+教培课	jiao pei ke	0
+清北班	qing bei ban	0
+联培生	lian pei sheng	0
+眼保操	yan bao cao	0
+启海话	qi hai hua	0
+舆服志	yu fu zhi	0
+超忆症	chao yi zheng	0
+坦培拉	tan pei la	0
+峄山碑	yi shan bei	0
+琉特琴	liu te qin	0
+延留音	yan liu yin	0
+兽亚纲	shou ya gang	0
+溶度积	rong du ji	0
+色阶图	se jie tu	0
+
+# 金融与保险
+汇缴	hui jiao	0
+开空单	kai kong dan	0
+回售权	hui shou quan	0
+领售权	ling shou quan	0
+柴犬币	chai quan bi	0
+空逼多	kong bi duo	0
+包邮税	bao you shui	0
+孕中险	yun zhong xian	0
+备孕险	bei yun xian	0
+赢利性	ying li xing	0
+
+# 游戏与动漫
+搓招	cuo zhao	0
+混天豹	hun tian bao	0
+奥苏安	ao su an	0
+忍义手	ren yi shou	0
+夜魇方	ye yan fang	0
+少狼主	shao lang zhu	0
+大合萨	da he sa	0
+攻壳车	gong ke che	0
+推凶本	tui xiong ben	0
+群内局	qun nei ju	0
+归票位	gui piao wei	0
+高费牌	gao fei pai	0
+哑鼓垫	ya gu dian	0
+玩乙女	wan yi nv	0
+
+# 历史与考古
+兴隆洼	xing long wa	0
+放马滩	fang ma tan	0
+轮台诏	lun tai zhao	0
+土佐藩	tu zuo fan	0
+波尼族	bo ni zu	0
+怯薛歹	qie xue dai	0
+绰斯甲	chuo si jia	0
+穹甲	qiong jia	0
+清弓	qing gong	0
+辛达族	xin da zu	0
+凡雅族	fan ya zu	0
+帖勒瑞	tie lei rui	0
+
+# 品牌与机构
+猫途鹰	mao tu ying	0
+食安法	shi an fa	0
+开卡礼	kai ka li	0
+
+# 生活与网络
+丑萌	chou meng	0
+冷榨	leng zha	0
+浓醇	nong chun	0
+假洋牌	jia yang pai	0
+大飒蜜	da sa mi	0
+美漫迷	mei man mi	0
+大棋党	da qi dang	0
+洋芋粑	yang yu ba	0
+枣花酥	zao hua su	0
+蒸鹿尾	zheng lu wei	0
+挡沙墙	dang sha qiang	0
+隔烟屏	ge yan ping	0
+筒形拱	tong xing gong	0
+圆棒榫	yuan bang sun	0
+救生毯	jiu sheng tan	0
+行李厢	xing li xiang	0
+摇表器	yao biao qi	0
+补光量	bu guang liang	0
+丢球权	diu qiu quan	0
+热噪点	re zao dian	0
+低半档	di ban dang	0
+大羊驼	da yang tuo	0
+小灰人	xiao hui ren	0
+干金酒	gan jin jiu	0
+执裁	zhi cai	0
+玻纤箭	bo xian jian	0
+面筐	mian kuang	0
+产检费	chan jian fei	0
+
+# 2026-11-24 新增：MNBVC 知乎语料新词（2 字词，共 94 词）
+# 医学与生物
+耳螨	er man	0
+痘肌	dou ji	0
+痰检	tan jian	0
+泵血	beng xue	0
+氧供	yang gong	0
+屈髋	qu kuan	0
+伸髋	shen kuan	0
+# 科技与数码
+锐捷	rui jie	0
+截幅	jie fu	0
+预燃	yu ran	0
+氘氚	dao chuan	0
+熵值	shang zhi	0
+低熵	di shang	0
+矿企	kuang qi	0
+厚釜	hou fu	0
+钢弦	gang xian	0
+# 学术与教育
+港硕	gang shuo	0
+蹭课	ceng ke	0
+圆唇	yuan chun	0
+汉匈	han xiong	0
+嬴姓	ying xing	0
+姒姓	si xing	0
+# 金融与保险
+妖债	yao zhai	0
+留抵	liu di	0
+募投	mu tou	0
+# 游戏与动漫
+灵灾	ling zai	0
+侧闪	ce shan	0
+溜鬼	liu gui	0
+龙狙	long ju	0
+骗氪	pian ke	0
+盲操	mang cao	0
+# 品牌与机构
+叠纸	die zhi	0
+美柚	mei you	0
+洁碧	jie bi	0
+蜂花	feng hua	0
+# 生活与网络
+皇汉	huang han	0
+锈色	xiu se	0
+鸡冻	ji dong	0
+服盆	fu pen	0
+陪娃	pei wa	0
+夜骑	ye qi	0
+抗揍	kang zou	0
+减档	jian dang	0
+铁汁	tie zhi	0
+冰饮	bing yin	0
+粗剪	cu jian	0
+棚拍	peng pai	0
+伞绳	san sheng	0
+耻感	chi gan	0
+耽改	dan gai	0
+旋盖	xuan gai	0
+撇捺	pie na	0
+麦饼	mai bing	0
+残糖	can tang	0
+铝箭	lv jian	0
+短横	duan heng	0
+冒痘	mao dou	0
+晒青	shai qing	0
+木筷	mu kuai	0
+青芒	qing mang	0
+护胃	hu wei	0
+饼皮	bing pi	0
+酸啤	suan pi	0
+胎宽	tai kuan	0
+跑姿	pao zi	0
+弦枕	xian zhen	0
+弦距	xian ju	0
+浅烘	qian hong	0
+夹胸	jia xiong	0
+撸铁	lu tie	0
+刮蹭	gua ceng	0
+漆水	qi shui	0
+瑰夏	gui xia	0
+哼鸣	heng ming	0
+
+# 2026-11-24 新增：MNBVC 知乎语料专业术语长尾（3 字词，共 52 词）
+# 科技与数码
+集烟腔	ji yan qiang	0
+叠瓦式	die wa shi	0
+全嵌式	quan qian shi	0
+双风叶	shuang feng ye	0
+缓震囊	huan zhen nang	0
+缓震胶	huan zhen jiao	0
+测控网	ce kong wang	0
+硅氧键	gui yang jian	0
+单翼机	dan yi ji	0
+半加器	ban jia qi	0
+# 医学与生物
+增敏剂	zeng min ji	0
+# 学术与教育
+长英质	chang ying zhi	0
+直翅类	zhi chi lei	0
+侵填体	qin tian ti	0
+异养型	yi yang xing	0
+带绦虫	dai tao chong	0
+喷发物	pen fa wu	0
+法罗语	fa luo yu	0
+壮侗语	zhuang dong yu	0
+令制国	ling zhi guo	0
+六花阵	liu hua zhen	0
+均输法	jun shu fa	0
+斡罗思	wo luo si	0
+兀鲁斯	wu lu si	0
+水达达	shui da da	0
+盐运司	yan yun si	0
+大司乐	da si yue	0
+路德教	lu de jiao	0
+提坦神	ti tan shen	0
+新阴流	xin yin liu	0
+全共斗	quan gong dou	0
+# 金融与保险
+差离值	cha li zhi	0
+值博率	zhi bo lv	0
+# 游戏与动漫
+拔刀斋	ba dao zhai	0
+猎命师	lie ming shi	0
+歼星炮	jian xing pao	0
+超曲速	chao qu su	0
+# 社会与机构
+公参民	gong can min	0
+拆车匠	chai che jiang	0
+# 生活与网络
+残糖量	can tang liang	0
+低粘度	di nian du	0
+长尖领	chang jian ling	0
+信销票	xin xiao piao	0
+寄物柜	ji wu gui	0
+男唱见	nan chang jian	0
+铸剑坊	zhu jian fang	0
+减时线	jian shi xian	0
+增时线	zeng shi xian	0
+
+# 2026-11-24 补录：高置信度固定搭配（含虚词但已成词）
+氘和氚	dao he chuan	0
+锂铍硼	li pi peng	0
+慨而慷	kai er kang	0
+
+# 2026-11-24 补录：高置信度固定搭配（续）
+咂了咂	za le za	0
+铍和硼	pi he peng	0
+碳和氮	tan he dan	0
+
+# 2026-11-25 新增：知乎热榜补充热词与容错读音
+# 时政与人物
+# 网络与游戏
+磊哥游戏	lei ge you xi	0
+磊哥	lei ge	0
+又是类魂	you shi lei hun	0
+双厨	shuang chu	0
+# 开发与工具
+# 宗教与常用
+告解室	gao jie shi	0
+告解	gao jie	0
+# 容错读音
+
+# 2026-11-25 补充热词
+高市	gao shi	0
+
+# 2026-11-25 新增：MNBVC 知乎语料四字词（219 词，3 个人名移至 name.dict.yaml，4 个地名移至 place.dict.yaml）
+# 科技与数码
+翼尖小翼	yi jian xiao yi	0
+碳板跑鞋	tan ban pao xie	0
+摇杆漂移	yao gan piao yi	0
+飞梭旋钮	fei suo xuan niu	0
+倒易点阵	dao yi dian zhen	0
+密度泛函	mi du fan han	0
+液氧煤油	ye yang mei you	0
+曲率引擎	qu lv yin qing	0
+离线渲染	li xian xuan ran	0
+独显直连	du xian zhi lian	0
+离线数仓	li xian shu cang	0
+光学取景	guang xue qu jing	0
+眼控对焦	yan kong dui jiao	0
+峰值对焦	feng zhi dui jiao	0
+黄斑对焦	huang ban dui jiao	0
+联动测距	lian dong ce ju	0
+双塔模型	shuang ta mo xing	0
+泛化误差	fan hua wu cha	0
+排序数组	pai xu shu zu	0
+冗余字段	rong yu zi duan	0
+拓扑超导	tuo pu chao dao	0
+聚变电站	ju bian dian zhan	0
+超导线圈	chao dao xian quan	0
+残差网络	can cha wang luo	0
+均值方差	jun zhi fang cha	0
+激光封边	ji guang feng bian	0
+温感变频	wen gan bian pin	0
+挥手智控	hui shou zhi kong	0
+底盘加热	di pan jia re	0
+涂层内胆	tu ceng nei dan	0
+塑钢框架	su gang kuang jia	0
+贴皮家具	tie pi jia ju	0
+建筑隔声	jian zhu ge sheng	0
+跑带面积	pao dai mian ji	0
+坡度调节	po du tiao jie	0
+智能调阻	zhi neng diao zu	0
+热力学熵	re li xue shang	0
+引力红移	yin li hong yi	0
+氦原子核	hai yuan zi he	0
+黑洞吸积	hei dong xi ji	0
+磷酸基团	lin suan ji tuan	0
+双盲对照	shuang mang dui zhao	0
+# 医学与生物
+麸质过敏	fu zhi guo min	0
+鼻头鼻翼	bi tou bi yi	0
+异尖线虫	yi jian xian chong	0
+鼻腔粘膜	bi qiang zhan mo	0
+垂体分泌	chui ti fen mi	0
+晚期骨癌	wan qi gu ai	0
+胃癌筛查	wei ai shai cha	0
+髌骨软骨	bin gu ruan gu	0
+枕下肌群	zhen xia ji qun	0
+胸肌内侧	xiong ji nei ce	0
+双眼皮褶	shuang yan pi zhe	0
+角膜散光	jiao mo san guang	0
+层流病房	ceng liu bing fang	0
+病理会诊	bing li hui zhen	0
+封存病历	feng cun bing li	0
+颈后大包	jing hou da bao	0
+造口形态	zao kou xing tai	0
+诊室美白	zhen shi mei bai	0
+鼻喷激素	bi pen ji su	0
+肠道粘膜	chang dao zhan mo	0
+省级三甲	sheng ji san jia	0
+思维反刍	si wei fan chu	0
+反刍思维	fan chu si wei	0
+阿尼姆斯	a ni mu si	0
+# 学术与教育
+清北华五	qing bei hua wu	0
+北大软微	bei da ruan wei	0
+央财上财	yang cai shang cai	0
+北清复交	bei qing fu jiao	0
+复旦经院	fu dan jing yuan	0
+协和北医	xie he bei yi	0
+首都经贸	shou du jing mao	0
+剑桥学派	jian qiao xue pai	0
+官话方言	guan hua fang yan	0
+南通方言	nan tong fang yan	0
+连读弱读	lian du ruo du	0
+熟词僻义	shu ci pi yi	0
+标日初级	biao ri chu ji	0
+简答论述	jian da lun shu	0
+毕设答辩	bi she da bian	0
+招收调剂	zhao shou tiao ji	0
+低分高录	di fen gao lu	0
+竞赛保送	jing sai bao song	0
+押题讲义	ya ti jiang yi	0
+核心考案	he xin kao an	0
+读博深造	du bo shen zao	0
+顶会顶刊	ding hui ding kan	0
+央美造型	yang mei zao xing	0
+职业九段	zhi ye jiu duan	0
+恋练有词	lian lian you ci	0
+# 金融与保险
+激进加息	ji jin jia xi	0
+抄底摸顶	chao di mo ding	0
+潜在卖盘	qian zai mai pan	0
+潜在买盘	qian zai mai pan	0
+吸筹建仓	xi chou jian cang	0
+临近交割	lin jin jiao ge	0
+股债平衡	gu zhai ping heng	0
+股债利差	gu zhai li cha	0
+浦发转债	pu fa zhuan zhai	0
+季度营收	ji du ying shou	0
+券商直投	quan shang zhi tou	0
+股东配售	gu dong pei shou	0
+晨星评级	chen xing ping ji	0
+固收自营	gu shou zi ying	0
+食利阶层	shi li jie ceng	0
+盐业专营	yan ye zhuan ying	0
+盐业改革	yan ye gai ge	0
+减保规则	jian bao gui ze	0
+寿险保额	shou xian bao e	0
+票据质押	piao ju zhi ya	0
+# 游戏与动漫
+怨恨之鬼	yuan hen zhi gui	0
+虚空大君	xu kong da jun	0
+奈拉齐姆	nai la qi mu	0
+风暴斗篷	feng bao dou peng	0
+精灵三戒	jing ling san jie	0
+辛达精灵	xin da jing ling	0
+护送魔戒	hu song mo jie	0
+御林铁卫	yu lin tie wei	0
+神界原罪	shen jie yuan zui	0
+超兽战队	chao shou zhan dui	0
+恰图兰卡	qia tu lan ka	0
+火红叶绿	huo hong ye lv	0
+湘北五虎	xiang bei wu hu	0
+双手大剑	shuang shou da jian	0
+希卡之石	xi ka zhi shi	0
+泰坦之灵	tai tan zhi ling	0
+荒野女巫	huang ye nv wu	0
+荒地魔女	huang di mo nv	0
+# 历史与人文
+隋末大乱	sui mo da luan	0
+江南士绅	jiang nan shi shen	0
+楚系外戚	chu xi wai qi	0
+江东大族	jiang dong da zu	0
+军功集团	jun gong ji tuan	0
+灭东突厥	mie dong tu jue	0
+波斯骑兵	bo si qi bing	0
+波黑塞族	bo hei sai zu	0
+旧式军队	jiu shi jun dui	0
+住吉长屋	zhu ji chang wu	0
+光之教堂	guang zhi jiao tang	0
+# 生活与网络
+啰里啰嗦	luo li luo suo	0
+翘二郎腿	qiao er lang tui	0
+堆砌辞藻	dui qi ci zao	0
+吹牛打屁	chui niu da pi	0
+厨房湿巾	chu fang shi jin	0
+硬式壶铃	ying shi hu ling	0
+壶铃摆荡	hu ling bai dang	0
+抖个机灵	dou ge ji ling	0
+深蹲硬拉	shen dun ying la	0
+硬拉深蹲	ying la shen dun	0
+哑铃深蹲	ya ling shen dun	0
+双倍燃脂	shuang bei ran zhi	0
+燃脂心率	ran zhi xin lv	0
+拳击拳套	quan ji quan tao	0
+竞技反曲	jing ji fan qu	0
+板头板尾	ban tou ban wei	0
+赛道圈速	sai dao quan su	0
+泰山原浆	tai shan yuan jiang	0
+帝国世涛	di guo shi tao	0
+淡色艾尔	dan se ai er	0
+德式小麦	de shi xiao mai	0
+德国黑啤	de guo hei pi	0
+坤沙工艺	kun sha gong yi	0
+纯粮固态	chun liang gu tai	0
+六大基酒	liu da ji jiu	0
+精酿酒馆	jing niang jiu guan	0
+滴滤咖啡	di lv ka fei	0
+冻干咖啡	dong gan ka fei	0
+低因咖啡	di yin ka fei	0
+浅度烘焙	qian du hong bei	0
+牛肉盖饭	niu rou gai fan	0
+调理牛排	tiao li niu pai	0
+熟铁炒锅	shu tie chao guo	0
+桃花芯木	tao hua xin mu	0
+豌豆颠儿	wan dou dian er	0
+蓝调口琴	lan diao kou qin	0
+柱式和弦	zhu shi he xian	0
+右手拨弦	you shou bo xian	0
+吉他指板	ji ta zhi ban	0
+吉他扫弦	ji ta sao xian	0
+哥特金属	ge te jin shu	0
+厄运金属	e yun jin shu	0
+激流金属	ji liu jin shu	0
+硬核朋克	ying he peng ke	0
+柴油朋克	chai you peng ke	0
+芭乐情歌	ba le qing ge	0
+抒情慢歌	shu qing man ge	0
+拉格泰姆	la ge tai mu	0
+鼓和贝斯	gu he bei si	0
+懒人花盆	lan ren hua pen	0
+海绵坐垫	hai mian zuo dian	0
+超轻粘土	chao qing nian tu	0
+固体水彩	gu ti shui cai	0
+抗敏牙膏	kang min ya gao	0
+画册排版	hua ce pai ban	0
+简体横排	jian ti heng pai	0
+竖屏影视	shu ping ying shi	0
+英剧美剧	ying ju mei ju	0
+苏南浙北	su nan zhe bei	0
+氪金抽卡	ke jin chou ka	0
+删评拉黑	shan ping la hei	0
+付费入圈	fu fei ru quan	0
+带薪拉屎	dai xin la shi	0
+逼逼叨叨	bi bi dao dao	0
+神神叨叨	shen shen dao dao	0
+盐选会员	yan xuan hui yuan	0
+盐选专栏	yan xuan zhuan lan	0
+
+# 2026-11-25 新增：知乎热榜缺词补录（人名已移至 name.dict.yaml）
+# 网络与热词
+丑狐	chou hu	0
+老特	lao te	0
+战恐局	zhan kong ju	0
+# 常用与术语
+偏帮	pian bang	0
+徒耗	tu hao	0
+镜映	jing ying	0
+
+# 2026-11-25 补：用户指定
+工作树	gong zuo shu	0
+
+# 2026-11-26 新增：知乎热榜缺词（4 词）
+拉爆	la bao	0
+日娱	ri yu	0
+鱼灯	yu deng	0
+回以	hui yi	0
+
+# 2026-11-27 新增：知乎热榜缺词（4 词）
+神七	shen qi	0
+登子	deng zi	0
+简文	jian wen	0
+蜡牌	la pai	0
+
+# 2026-11-28 新增：知乎热榜缺词（7 词）
+注气	zhu qi	0
+光凝术	guang ning shu	0
+融脸	rong lian	0
+畸高	ji gao	0
+连阳	lian yang	0
+食安	shi an	0
+贝普若韦生	bei pu ruo wei sheng	0
+
+# 2026-11-29 新增：知乎热榜缺词（5 词）
+变灯	bian deng	0
+首辆	shou liang	0
+四者	si zhe	0
+同责	tong ze	0
