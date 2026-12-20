@@ -2827,13 +2827,11 @@ sort: by_weight
 暴恐	bao kong	0
 来显	lai xian	0
 # 2026-11-08 新增：知乎热榜热词（原神与《影之刃零》角色/电竞与体育/军事枪械/超冷原子与生物/影视综艺人物/历史与网络用语，来自 zhihu_missing_2026-11-08 分词缺失词）
-达妮卡	da ni ka	0
 安娜丝塔夏	an na si ta xia	0
 安娜斯塔夏	an na si ta xia	0
 别捷尼茨卡娅	bie jie ni ci ka ya	0
 生之执政	sheng zhi zhi zheng	0
 白赤练	bai chi lian	0
-花千笑	hua qian xiao	0
 魂大人	hun da ren	0
 推关	tui guan	0
 盾怪	dun guai	0
@@ -4786,3 +4784,308 @@ sort: by_weight
 中温菌	zhong wen jun	0
 初平	chu ping	0
 跨州	kua zhou	0
+
+# 2026-12-13 补充：手动补词（5 词）
+聚合站	ju he zhan	0
+半残疾	ban can ji	0
+呛住	qiang zhu	0
+呛住了	qiang zhu le	0
+
+# 2026-12-14 新增：知乎热榜缺词（11 词）
+弗迪	fu di	0
+政争	zheng zheng	0
+上收	shang shou	0
+抽引	chou yin	0
+渗渠	shen qu	0
+激桶	ji tong	0
+京钱	jing qian	0
+倒锥壳水塔	dao zhui ke shui ta	0
+双蒸法	shuang zheng fa	0
+指增	zhi zeng	0
+掺半	chan ban	0
+
+# 2026-12-15 新增：知乎热榜缺词（15 词）
+键合	jian he	0
+园方	yuan fang	0
+持时	chi shi	0
+楔体	xie ti	0
+磨花	mo hua	0
+稻鸭共作	dao ya gong zuo	0
+穆黑	mu hei	0
+脱锁	tuo suo	0
+训宠	xun chong	0
+逆冲	ni chong	0
+鞭梢	bian shao	0
+日龄	ri ling	0
+抬笔	tai bi	0
+
+# 2026-12-16 新增：AIHOT 语料挖词（205 词）
+提示注入	ti shi zhu ru	0
+红队测试	hong dui ce shi	0
+红队人员	hong dui ren yuan	0
+红队演练	hong dui yan lian	0
+思维链	si wei lian	0
+链式思维	lian shi si wei	0
+链式推理	lian shi tui li	0
+多步推理	duo bu tui li	0
+混合专家	hun he zhuan jia	0
+路由专家	lu you zhuan jia	0
+专家并行	zhuan jia bing xing	0
+共享专家	gong xiang zhuan jia	0
+投机解码	tou ji jie ma	0
+推测解码	tui ce jie ma	0
+预填充	yu tian chong	0
+预填充池	yu tian chong chi	0
+预取	yu qu	0
+指令遵循	zhi ling zun xun	0
+指令跟随	zhi ling gen sui	0
+指令层级	zhi ling ceng ji	0
+指令微调	zhi ling wei tiao	0
+奖励黑客	jiang li hei ke	0
+奖励作弊	jiang li zuo bi	0
+奖励函数	jiang li han shu	0
+沙箱逃逸	sha xiang tao yi	0
+沙箱隔离	sha xiang ge li	0
+深伪	shen wei	0
+越狱攻击	yue yu gong ji	0
+通用越狱	tong yong yue yu	0
+注入防御	zhu ru fang yu	0
+后门攻击	hou men gong ji	0
+投毒样本	tou du yang ben	0
+数据投毒	shu ju tou du	0
+蒸馏攻击	zheng liu gong ji	0
+模型蒸馏	mo xing zheng liu	0
+知识蒸馏	zhi shi zheng liu	0
+监督微调	jian du wei tiao	0
+全量微调	quan liang wei tiao	0
+中期训练	zhong qi xun lian	0
+重训	chong xun	0
+灾难性遗忘	zai nan xing yi wang	0
+机器遗忘	ji qi yi wang	0
+对齐审计	dui qi shen ji	0
+对齐失败	dui qi shi bai	0
+对齐事故	dui qi shi gu	0
+安全对齐	an quan dui qi	0
+失准报告	shi zhun bao gao	0
+失准事件	shi zhun shi jian	0
+失准监控	shi zhun jian kong	0
+审计博弈	shen ji bo yi	0
+最小权限	zui xiao quan xian	0
+数据驻留	shu ju zhu liu	0
+数据飞轮	shu ju fei lun	0
+凭据窃取	ping ju qie qu	0
+内容溯源	nei rong su yuan	0
+文本水印	wen ben shui yin	0
+水印技术	shui yin ji shu	0
+评分器	ping fen qi	0
+规划器	gui hua qi	0
+标注者	biao zhu zhe	0
+子代理	zi dai li	0
+子智能体	zi zhi neng ti	0
+自主代理	zi zhu dai li	0
+编码代理	bian ma dai li	0
+编程助手	bian cheng zhu shou	0
+工具调用	gong ju diao yong	0
+代码围栏	dai ma wei lan	0
+斜杠命令	xie gang ming ling	0
+函数签名	han shu qian ming	0
+上下文窗口	shang xia wen chuang kou	0
+长上下文	chang shang xia wen	0
+上下文腐化	shang xia wen fu hua	0
+上下文长度	shang xia wen chang du	0
+上下文压缩	shang xia wen ya suo	0
+前缀缓存	qian zhui huan cun	0
+缓存命中	huan cun ming zhong	0
+缓存读取	huan cun du qu	0
+缓存过期	huan cun guo qi	0
+共享缓存	gong xiang huan cun	0
+首字延迟	shou zi yan chi	0
+解码速度	jie ma su du	0
+推理效率	tui li xiao lv	0
+推理栈	tui li zhan	0
+推理强度	tui li qiang du	0
+推理档位	tui li dang wei	0
+推理框架	tui li kuang jia	0
+约束解码	yue shu jie ma	0
+拒绝采样	ju jue cai yang	0
+测试时计算	ce shi shi ji suan	0
+推理时扩展	tui li shi kuo zhan	0
+长思考	chang si kao	0
+努力级别	nu li ji bie	0
+长时程	chang shi cheng	0
+长程任务	chang cheng ren wu	0
+跨会话	kua hui hua	0
+跨端	kua duan	0
+跨云	kua yun	0
+周活	zhou huo	0
+周活跃	zhou huo yue	0
+秒级	miao ji	0
+去标识化	qu biao zhi hua	0
+检索增强	jian suo zeng qiang	0
+向量搜索	xiang liang sou suo	0
+向量检索	xiang liang jian suo	0
+向量嵌入	xiang liang qian ru	0
+私测	si ce	0
+持久记忆	chi jiu ji yi	0
+生产就绪	sheng chan jiu xu	0
+研究预览	yan jiu yu lan	0
+首帧	shou zhen	0
+尾帧	wei zhen	0
+末帧	mo zhen	0
+图生视频	tu sheng shi pin	0
+文生图	wen sheng tu	0
+视频生成	shi pin sheng cheng	0
+文生视频	wen sheng shi pin	0
+图生图	tu sheng tu	0
+文生语音	wen sheng yu yin	0
+语音克隆	yu yin ke long	0
+声音克隆	sheng yin ke long	0
+唇形同步	chun xing tong bu	0
+口型同步	kou xing tong bu	0
+开源模型	kai yuan mo xing	0
+闭源模型	bi yuan mo xing	0
+前沿模型	qian yan mo xing	0
+后训练	hou xun lian	0
+模型权重	mo xing quan zhong	0
+多模态模型	duo mo tai mo xing	0
+编码模型	bian ma mo xing	0
+视频模型	shi pin mo xing	0
+语音模型	yu yin mo xing	0
+音乐模型	yin yue mo xing	0
+开源大模型	kai yuan da mo xing	0
+基座模型	ji zuo mo xing	0
+基模	ji mo	0
+世界模型	shi jie mo xing	0
+具身智能	ju shen zhi neng	0
+扩散模型	kuo san mo xing	0
+开放权重	kai fang quan zhong	0
+开源权重	kai yuan quan zhong	0
+万亿参数	wan yi can shu	0
+活跃参数	huo yue can shu	0
+智能指数	zhi neng zhi shu	0
+线性注意力	xian xing zhu yi li	0
+稀疏注意力	xi shu zhu yi li	0
+混合精度	hun he jing du	0
+张量并行	zhang liang bing xing	0
+流水线并行	liu shui xian bing xing	0
+内核融合	nei he rong he	0
+注意力头	zhu yi li tou	0
+前向传播	qian xiang chuan bo	0
+激活探针	ji huo tan zhen	0
+消融实验	xiao rong shi yan	0
+幻觉率	huan jue lv	0
+失败模式	shi bai mo shi	0
+知识工作	zhi shi gong zuo	0
+知识截止	zhi shi jie zhi	0
+波次	bo ci	0
+增员	zeng yuan	0
+配水	pei shui	0
+嵌字	qian zi	0
+盲品	mang pin	0
+脑暴	nao bao	0
+插桩	cha zhuang	0
+锁页内存	suo ye nei cun	0
+主机内存	zhu ji nei cun	0
+主机存储	zhu ji cun chu	0
+显存占用	xian cun zhan yong	0
+存内计算	cun nei ji suan	0
+限缩	xian suo	0
+回灌	hui guan	0
+检入	jian ru	0
+正类	zheng lei	0
+示教	shi jiao	0
+无袖带	wu xiu dai	0
+袖带	xiu dai	0
+万卡级	wan ka ji	0
+弱到强	ruo dao qiang	0
+马特廖什卡	ma te liao shi ka	0
+湿实验室	shi shi yan shi	0
+虚拟试穿	xu ni shi chuan	0
+私募配售	si mu pei shou	0
+投前估值	tou qian gu zhi	0
+循环融资	xun huan rong zi	0
+年化营收	nian hua ying shou	0
+年化收入	nian hua shou ru	0
+网络靶场	wang luo ba chang	0
+监管俘获	jian guan fu huo	0
+版权诉讼	ban quan su song	0
+全息对偶	quan xi dui ou	0
+火山方舟	huo shan fang zhou	0
+腾讯元宝	teng xun yuan bao	0
+硅基流动	gui ji liu dong	0
+灵波	ling bo	0
+蚂蚁灵波	ma yi ling bo	0
+# 2026-12-17 新增：知乎热榜缺词（1 词）
+水分亏缺	shui fen kui que	0
+
+# 2026-12-17 新增：AIHOT 开放接口语料挖词（26 词）
+词错率	ci cuo lv	0
+高噪耳语	gao zao er yu	0
+稀宇科技	xi yu ke ji	0
+亚秒级	ya miao ji	0
+词级	ci ji	0
+裸片	luo pian	0
+归母	gui mu	0
+共置	gong zhi	0
+矿商	kuang shang	0
+声画	sheng hua	0
+首包	shou bao	0
+削峰	xue feng	0
+长会话	chang hui hua	0
+扩画	kuo hua	0
+蓝潮	lan chao	0
+数据摄取	shu ju she qu	0
+受限模式	shou xian mo shi	0
+身份感知	shen fen gan zhi	0
+推理钩子	tui li gou zi	0
+弹幕翻译	dan mu fan yi	0
+禾赛	he sai	0
+近失	jin shi	0
+
+# 2026-12-17 补充：手动补词（5 词）
+对敲	dui qiao	0
+扩列	kuo lie	0
+闻味	wen wei	0
+闻闻味	wen wen wei	0
+装糖	zhuang tang	0
+
+# 2026-12-17 补充：手动补词（1 词）
+检疫区	jian yi qu	0
+
+# 2026-12-18 新增：知乎热榜缺词（4 词）
+中系	zhong xi	0
+保壳	bao ke	0
+铁锂	tie li	0
+伪人感	wei ren gan	0
+
+# 2026-12-19 新增：知乎热榜缺词（7 词）
+弓网	gong wang	0
+代账	dai zhang	0
+博资	bo zi	0
+献替	xian ti	0
+词臣	ci chen	0
+界车	jie che	0
+班助	ban zhu	0
+
+# 2026-12-20 新增：知乎热榜缺词（25 词）
+借展	jie zhan	0
+器身	qi shen	0
+方尊	fang zun	0
+铸有	zhu you	0
+全器	quan qi	0
+分铸法	fen zhu fa	0
+彩釉陶	cai you tao	0
+残石	can shi	0
+封断	feng duan	0
+蛇钮	she niu	0
+表义	biao yi	0
+酒尊	jiu zun	0
+绘有	hui you	0
+鼎身	ding shen	0
+鼎腹	ding fu	0
+陶鹰鼎	tao ying ding	0
+滇王之印	dian wang zhi yin	0
+琅琊刻石	lang ya ke shi	0
+利簋	li gui	0
+妇好鸮尊	fu hao xiao zun	0
+纵目面具	zong mu mian ju	0

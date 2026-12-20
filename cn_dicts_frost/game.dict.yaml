@@ -17817,10 +17817,8 @@ use_preset_vocabulary: false
 艾莉萨	ai li sa	12
 艾莉萨击日者	ai li sa ji ri zhe	2
 埃林	ai lin	104
-艾琳娜	ai lin na	523
 艾林诺尔	ai lin nuo er	2
 艾林松	ai lin song	3
-埃隆	ai long	1955
 埃隆巴克	ai long ba ke	1
 埃隆巴克保护者	ai long ba ke bao hu zhe	1
 艾隆汉	ai long han	3
@@ -38737,7 +38735,6 @@ use_preset_vocabulary: false
 罗德里格之心	luo de li ge zhi xin	8
 罗德隆废墟	luo de long fei xu	1
 洛丁的线索	luo ding de xian suo	2
-罗顿	luo dun	57
 罗恩格隆	luo en ge long	1
 洛恩戈鲁	luo en ge lu	1
 洛恩戈鲁裂心之弓	luo en ge lu lie xin zhi gong	1
@@ -40948,7 +40945,6 @@ use_preset_vocabulary: false
 莫特加	mo te jia	6
 莫特雷	mo te lei	4
 摩特维克	mo te wei ke	2
-魔藤	mo teng	41
 魔藤碎片	mo teng sui pian	2
 魔铁	mo tie	148
 魔铁板甲	mo tie ban jia	2
@@ -70324,7 +70320,6 @@ use_preset_vocabulary: false
 震荡地雷	zhen dang di lei	66
 正义可不会自己伸张	zheng yi ke bu hui zi ji shen zhang	2
 正在肃清敌人	zheng zai su qing di ren	39
-智械危机	zhi xie wei ji	3571
 支援型英雄	zhi yuan xing ying xiong	294
 重型脉冲步枪	zhong xing mai chong bu qiang	5
 周美玲	zhou mei ling	37
@@ -73087,7 +73082,6 @@ use_preset_vocabulary: false
 斐长空	fei chang kong	10
 非常细的河沙	fei chang xi de he sha	14
 非传染瘟疫	fei chuan ran wen yi	2
-飞翠	fei cui	29
 翡翠烧卖	fei cui shao mai	4
 绯村流三段	fei cun liu san duan	1
 肥大的青蛙	fei da de qing wa	12
@@ -119780,7 +119774,6 @@ use_preset_vocabulary: false
 杰斐文	jie fei wen	7
 截击舰	jie ji jian	26
 截击舰操作	jie ji jian cao zuo	8
-杰拉斯	jie la si	106
 解锚	jie mao	61
 姐妹会	jie mei hui	7283
 杰尼勒布	jie ni le bu	1
@@ -147052,3 +147045,8 @@ use_preset_vocabulary: false
 
 # 2026-12-09 新增：米哈游等游戏名补充（3 词）
 崩坏因缘精灵	beng huai yin yuan jing ling	2
+
+# 2026-12-15 新增：仙剑奇侠传角色（1 词）
+
+# 2026-12-16 新增：知乎热榜缺词游戏角色名（1 词）
+敖尹	ao yin	2
